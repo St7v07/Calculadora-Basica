@@ -2,7 +2,7 @@
 
 Calculadora web interactiva desarrollada con **HTML5, CSS3 y JavaScript** puro, diseñada con una interfaz oscura y acentos neón. Permite realizar operaciones aritméticas fundamentales tanto con el ratón como desde el teclado físico.
 
-🔗 **Demo en vivo:** [https://st7v07.github.io/calculadora-basica/](https://st7v07.github.io/calculadora-basica/)
+🔗 **Demo en vivo:** [https://st7v07.github.io/calculadora-basica/](https://github.com/St7v07/Calculadora-Basica)
 
 ---
 
